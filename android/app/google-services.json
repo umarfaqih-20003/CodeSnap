@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131014961556",
+    "project_id": "qr-fire-demo",
+    "storage_bucket": "qr-fire-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131014961556:android:47221c587b2ec93927c781",
+        "android_client_info": {
+          "package_name": "com.example.qr_fire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDja5GaXpq4uZ8C6-eAINFHHw9CzwKgIY8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
